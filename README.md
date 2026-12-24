@@ -1,6 +1,6 @@
 <div align="center">
 
-# ✦ Shadows UI Motion
+#  Shadows UI Motion
 
 **Turn a brief or voice-over into a silky, Apple-style UI motion reel — built in Remotion, verified with frame-level QA.**
 
